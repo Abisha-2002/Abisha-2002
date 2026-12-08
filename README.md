@@ -27,7 +27,6 @@
 - 🎨 Passionate about UI/UX Design
 - 📚 Always learning new technologies
 - 🚀 Open to collaborating on exciting projects
-- 💬 Ask me about **Java, Spring Boot, React, Python, or Machine Learning**
 - ⚡ Fun fact: I believe clean code is a work of art
 
 ---
